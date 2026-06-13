@@ -1,0 +1,7 @@
+<menu id="MainMenu" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <menu-item id="set_limit" label="@Strings.menu_set_limit" />
+    <menu-item id="add_200" label="@Strings.menu_add_200" />
+    <menu-item id="add_500" label="@Strings.menu_add_500" />
+    <menu-item id="undo" label="@Strings.menu_undo" />
+    <menu-item id="reset_day" label="@Strings.menu_reset_day" />
+</menu>
